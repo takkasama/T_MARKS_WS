@@ -1,4 +1,4 @@
-package cr.ac.una.sicobuws.util;
+package io.github.takkasama.tmark.template.util;
 
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
