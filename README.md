@@ -48,7 +48,7 @@ cd template-web-service-java-maven
 Edit `pom.xml` to change its Maven coordinates:
 
 ```xml
-<groupId>com.example</groupId>
+<groupId>io.github.takkasama.tmark</groupId>
 <artifactId>my-web-service</artifactId>
 <version>1.0-SNAPSHOT</version>
 <packaging>war</packaging>

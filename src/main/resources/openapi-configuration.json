@@ -1,6 +1,6 @@
 {
     "resourcePackages": [
-        "cr.ac.una.web.template.controller"
+        "io.github.takkasama.tmark.template.controller"
     ],
     "prettyPrint": true,
     "cacheTTL": 0,
